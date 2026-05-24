@@ -38,7 +38,7 @@ PSNAWP==3.0.1
 # homeassistant.components.qrcode
 # homeassistant.components.seven_segments
 # homeassistant.components.sighthound
-Pillow==12.1.1
+Pillow==12.2.0
 
 # homeassistant.components.plex
 PlexAPI==4.15.16
@@ -1277,7 +1277,7 @@ lunatone-rest-api-client==0.7.0
 lupupy==0.3.2
 
 # homeassistant.components.scrape
-lxml==6.0.1
+lxml==6.1.0
 
 # homeassistant.components.matrix
 matrix-nio==0.25.2
